@@ -1,0 +1,13 @@
+{
+  "name": "ad-kw-spy",
+  "description": "Ad KW Spy: competitor ad research for search arbitrage, from MarketingLabs.ca",
+  "owner": { "name": "MarketingLabs.ca", "url": "https://marketinglabs.ca" },
+  "plugins": [
+    {
+      "name": "ad-kw-spy",
+      "description": "Every Meta and Google ad pointing at a domain: headlines, search terms pushed, dates, placements, countries and landing pages.",
+      "source": "./",
+      "category": "marketing"
+    }
+  ]
+}

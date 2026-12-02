@@ -1,0 +1,20 @@
+{
+  "name": "ad-kw-spy",
+  "version": "0.1.2",
+  "description": "Every Meta and Google ad pointing at a domain: headlines, search terms pushed, dates, placements, countries and landing pages, as a CSV or sheet. Built for search arbitrage research.",
+  "author": {
+    "name": "MarketingLabs.ca",
+    "url": "https://marketinglabs.ca"
+  },
+  "homepage": "https://github.com/mikestothers-tech/ad-kw-spy",
+  "repository": "https://github.com/mikestothers-tech/ad-kw-spy",
+  "keywords": [
+    "search arbitrage",
+    "ad spy",
+    "meta ad library",
+    "google ads transparency",
+    "competitor research"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "license": "MIT"
+}
